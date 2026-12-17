@@ -7,7 +7,7 @@ The official issue tracker for CinderRPG
 
 | Total reports | Active | Closed | Reported (7 days) | Closed (7 days) |
 |:---:|:---:|:---:|:---:|:---:|
-| **729** | **61** | **668** | 19 | 13 |
+| **730** | **62** | **668** | 19 | 13 |
 
 ### By outcome
 
@@ -30,7 +30,7 @@ The official issue tracker for CinderRPG
 | TPS | 1 | 0 |
 | FPS | 2 | 0 |
 | NPC Bug | 56 | 2 |
-| Urgent | 18 | 0 |
+| Urgent | 19 | 1 |
 | Investigating | 30 | 2 |
 | Needs Info | 17 | 8 |
 | Stale | 46 | 46 |
@@ -41,6 +41,6 @@ The official issue tracker for CinderRPG
 
 Median time to close: **0.9 days** | Busiest week: **2025-01-06** (84 reports)
 
-<sub>Updated automatically, last on 2026-12-17 12:02 UTC. Reports are filed through the Discord bug report forum.</sub>
+<sub>Updated automatically, last on 2026-12-17 18:02 UTC. Reports are filed through the Discord bug report forum.</sub>
 
 <!-- tracker-stats:end -->
