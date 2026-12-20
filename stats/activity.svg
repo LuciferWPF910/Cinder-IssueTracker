@@ -46,7 +46,7 @@
 <rect x="785.8" y="242.8" width="11.1" height="13.2" rx="1.5" fill="#f0883e"/>
 <rect x="798.8" y="249.4" width="11.1" height="6.6" rx="1.5" fill="#3fb950"/>
 <text x="797.8" y="278" font-size="11" fill="#8b949e" text-anchor="middle">07 Dec</text>
-<rect x="816.5" y="246.4" width="11.1" height="9.6" rx="1.5" fill="#f0883e"/>
+<rect x="816.5" y="245.2" width="11.1" height="10.8" rx="1.5" fill="#f0883e"/>
 <rect x="829.6" y="248.2" width="11.1" height="7.8" rx="1.5" fill="#3fb950"/>
 <text x="844" y="294" font-size="11" fill="#8b949e" text-anchor="end">week starting</text>
 </svg>
